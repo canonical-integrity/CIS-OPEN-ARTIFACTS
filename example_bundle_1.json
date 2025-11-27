@@ -1,0 +1,10 @@
+{
+  "bundle_id": "EXAMPLE-BUNDLE-1",
+  "timestamp_utc": "2025-01-01T12:00:00Z",
+  "profile": "CIP-1-DEMO",
+  "record_count": 1024,
+  "ceb_digest": "SHA256:TOY-CEB-DIGEST",
+  "actions_digest": "SHA256:TOY-ACTIONS-DIGEST",
+  "summary_digest": "SHA256:TOY-SUMMARY-DIGEST",
+  "verdict": "PASS"
+}
